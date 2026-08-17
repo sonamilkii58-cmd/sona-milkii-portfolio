@@ -1,0 +1,184 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f4f7;
+}
+
+/* Header */
+
+.dashboard-header {
+    background: darkblue;
+    color: white;
+    padding: 20px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dashboard-header h1 {
+    margin: 0;
+}
+
+/* Logout */
+
+#logoutBtn {
+    background: white;
+    color: darkblue;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#logoutBtn:hover {
+    background: #ddd;
+}
+
+/* Dashboard */
+
+.dashboard {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+/* Statistics */
+
+.stats-card {
+    background: white;
+    width: 250px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.stats-card h2 {
+    color: darkblue;
+}
+
+#messageCount {
+    font-size: 40px;
+    font-weight: bold;
+    color: darkblue;
+    margin: 10px 0;
+}
+
+/* Messages */
+
+.messages-section h2 {
+    color: darkblue;
+    margin-bottom: 25px;
+}
+
+#messages {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Message Card */
+
+.message-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.message-card:hover {
+    transform: translateY(-5px);
+}
+
+.message-card h3 {
+    color: darkblue;
+    margin-top: 0;
+}
+
+.message-card p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .dashboard-header {
+        padding: 15px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .dashboard {
+        width: 95%;
+    }
+
+    .stats-card {
+        width: 100%;
+    }
+}
+.delete-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.delete-btn:hover {
+    background: #b02a37;
+}
+#searchInput {
+    width: 100%;
+    padding: 14px 16px;
+
+    margin-bottom: 25px;
+
+    border: 1px solid #ccc;
+    border-radius: 10px;
+
+    font-size: 16px;
+
+    outline: none;
+}
+
+#searchInput:focus {
+    border-color: darkblue;
+
+    box-shadow:
+        0 0 5px rgba(0, 0, 139, 0.3);
+}
+.edit-btn {
+    background: #ffc107;
+    color: #222;
+
+    border: none;
+
+    padding: 10px 18px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    margin-top: 10px;
+
+    margin-right: 8px;
+}
+
+.edit-btn:hover {
+    background: #e0a800;
+}
