@@ -1,14 +1,14 @@
 {
-  "name": "backend",
+  "name": "sona-milkii-portfolio-backend",
   "version": "1.0.0",
-  "main": "index.js",
+  "description": "Backend for Sona Milkii Portfolio",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js"
   },
   "keywords": [],
-  "author": "",
+  "author": "Sona Milkii",
   "license": "ISC",
-  "description": "",
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",
