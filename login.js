@@ -26,7 +26,7 @@ loginForm.addEventListener(
 
             const response =
                 await fetch(
-                    "http://localhost:3000/api/login",
+                    "https://sona-milkii-portfolio.onrender.com/api/login",
                     {
 
                         method: "POST",

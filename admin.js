@@ -39,7 +39,7 @@ async function loadMessages() {
     try {
 
         const response = await fetch(
-            "http://localhost:3000/api/contacts",
+            "http:///api/contacts",
             {
                 headers: {
                     "Authorization": `Bearer ${token}`
@@ -208,7 +208,7 @@ async function deleteMessage(id) {
     try {
 
         const response = await fetch(
-            `http://localhost:3000/api/contacts/${id}`,
+            `https://sona-milkii-portfolio.onrender.com/api/contacts/${id}`,
             {
                 method: "DELETE",
 
@@ -324,7 +324,7 @@ async function editMessage(contact) {
     try {
 
         const response = await fetch(
-            `http://localhost:3000/api/contacts/${contact._id}`,
+            `https://sona-milkii-portfolio.onrender.com/api/contacts/${contact._id}`,
             {
 
                 method: "PUT",
