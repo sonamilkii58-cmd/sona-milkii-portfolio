@@ -24,30 +24,21 @@ loginForm.addEventListener(
 
         try {
 
-            const response =
-                await fetch(
-                    "https://sona-milkii-portfolio.onrender.com/api/login",
-                    {
+            const response = await fetch(
+    "https://sona-milkii-portfolio.onrender.com/api/login",
+    {
+        method: "POST",
 
-                        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
 
-                        headers: {
-
-                            "Content-Type":
-                                "application/json"
-
-                        },
-
-                        body: JSON.stringify({
-
-                            username,
-                            password
-
-                        })
-
-                    }
-                );
-
+        body: JSON.stringify({
+            username: username,
+            password: password
+        })
+    }
+);
             const data =
                 await response.json();
 
