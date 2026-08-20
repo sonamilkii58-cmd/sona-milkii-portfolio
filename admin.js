@@ -39,13 +39,13 @@ async function loadMessages() {
     try {
 
         const response = await fetch(
-            "http:///api/contacts",
-            {
-                headers: {
-                    "Authorization": `Bearer ${token}`
-                }
-            }
-        );
+    "https://sona-milkii-portfolio.onrender.com/api/contacts",
+    {
+        headers: {
+            "Authorization": `Bearer ${token}`
+        }
+    }
+);
 
         const data = await response.json();
 
